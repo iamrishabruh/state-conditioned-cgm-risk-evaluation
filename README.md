@@ -1,5 +1,9 @@
 # state-conditioned-cgm-risk-evaluation
 
+## Reviewer quick start
+
+**Engineering focus:** reproducible research protocol, data validation, state-stratified evaluation and probabilistic calibration. Review the methodology and run the documented pytest suite. The repository is a research scaffold, not a validated clinical model; no empirical experiments have been run.
+
 A research framework and evaluation protocol for **state-conditioned, calibration-first risk
 prediction** in continuous glucose monitoring (CGM) for type 1 diabetes (T1D).
 
@@ -197,7 +201,7 @@ follows the calibration tutorial of
 The repository is a standard `pip install -e .` Python package.
 
 ```bash
-git clone https://github.com/<your-org>/state-conditioned-cgm-risk-evaluation.git
+git clone https://github.com/iamrishabruh/state-conditioned-cgm-risk-evaluation.git
 cd state-conditioned-cgm-risk-evaluation
 python -m venv .venv
 # Windows PowerShell:   .venv\Scripts\Activate.ps1
