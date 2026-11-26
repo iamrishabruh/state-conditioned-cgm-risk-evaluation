@@ -35,7 +35,7 @@ Thumbs.db
 reports/*
 !reports/.gitkeep
 
-data/
+/data/
 datasets/
 *.csv
 *.parquet
@@ -49,7 +49,7 @@ datasets/
 *.pkl
 *.joblib
 
-models/
+/models/
 checkpoints/
 *.pt
 *.pth

@@ -1,5 +1,9 @@
 # state-conditioned-cgm-risk-evaluation
 
+See the [engineering review and verification record](docs/verification.md) for executed checks, source references, and limitations.
+
+**Current reproducibility limit:** the full pipeline is blocked by missing `data` and `models` packages. The state-labeling, calibration, and metrics subset passes 26 tests. No clinical dataset evaluation has been run.
+
 ## Reviewer quick start
 
 **Engineering focus:** reproducible research protocol, data validation, state-stratified evaluation and probabilistic calibration. Review the methodology and run the documented pytest suite. The repository is a research scaffold, not a validated clinical model; no empirical experiments have been run.
